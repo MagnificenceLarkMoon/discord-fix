@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magnificencelarkmoon.github.io/discord-fix/sitemap.xml
